@@ -1,0 +1,13 @@
+# Build output
+build/
+*.out
+
+# clangd
+.cache/
+compile_commands.json
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
